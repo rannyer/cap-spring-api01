@@ -22,4 +22,15 @@ public class AlunoController {
     public Aluno add(@RequestBody Aluno aluno){
         return alunoService.criarAluno(aluno);
     }
+    @GetMapping("/aprovados")
+    public List<Aluno> getAprovados(){
+        return alunoService.buscarAlunosAprovados();
+    }
+    @GetMapping("/cidade/{cidade}")
+    public List<Aluno> getAlunosByCidade(@PathVariable String cidade){
+        return alunoService.buscarAlunoPorCidade(cidade);
+    }
+
+
+
 }

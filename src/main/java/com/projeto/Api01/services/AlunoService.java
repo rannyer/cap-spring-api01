@@ -29,6 +29,12 @@ public class AlunoService {
     public Aluno criarAluno(Aluno aluno){
         return alunoRepository.save(aluno);
     }
+    public List<Aluno> buscarAlunosAprovados(){
+        return alunoRepository.findByMediaGreaterThan(7.0);
+    }
+    public List<Aluno> buscarAlunoPorCidade(String cidade){
+        return alunoRepository.findByCidade(cidade);
+    }
 
 
 }

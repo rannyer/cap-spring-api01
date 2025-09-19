@@ -2,14 +2,10 @@ package com.projeto.Api01.models;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.*;
-import lombok.AllArgsConstructor;
 import lombok.Data;
-import lombok.NoArgsConstructor;
-import org.springframework.context.annotation.Configuration;
 
 @Entity
 @Data
-
 public class Aluno {
 
     @Id
@@ -21,13 +17,27 @@ public class Aluno {
     @Column(name = "media_final")
     private double media;
 
-    public Aluno(Long id, String nome, double media) {
+    private String cidade;
+
+    @OneToOne
+    private Endereco endereco;
+
+    public Aluno(Long id, String nome, double media, String cidade) {
         this.id = id;
         this.nome = nome;
         this.media = media;
+        this.cidade = cidade;
     }
 
     public Aluno() {
+    }
+
+    public String getCidade() {
+        return cidade;
+    }
+
+    public void setCidade(String cidade) {
+        this.cidade = cidade;
     }
 
     public Long getId() {
