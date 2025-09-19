@@ -15,7 +15,7 @@ public interface AlunoRepository extends JpaRepository<Aluno, Long> {
     List<Aluno> findByMediaGreaterThan(double media);
     List<Aluno> findByCidade(String cidade);
 
-    List<Aluno> findByCidadeAndNotaGreaterThan(String cidade, double nota);
+//    List<Aluno> findByCidadeAndNotaGreaterThan(String cidade, double nota);
 
 //    @Query("SELECT a FROM ALUNO a where a.cidade = :cidade AND a.media_final > :nota")
 //    List<Aluno> buscarPorCidadeENotaMaior(

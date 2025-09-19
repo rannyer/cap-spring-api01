@@ -1,9 +1,6 @@
 package com.projeto.Api01.models;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
+import jakarta.persistence.*;
 
 @Entity
 public class Endereco {
@@ -16,6 +13,9 @@ public class Endereco {
     private String bairro;
     private String rua;
     private int numero;
+
+//    @ManyToOne
+//    private Aluno aluno;
 
     public Endereco() {
     }

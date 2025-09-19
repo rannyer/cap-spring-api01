@@ -19,7 +19,9 @@ public class Aluno {
 
     private String cidade;
 
-    @OneToOne
+
+    @OneToOne(cascade = CascadeType.ALL)
+    @JoinColumn(name = "endereco_id")
     private Endereco endereco;
 
     public Aluno(Long id, String nome, double media, String cidade) {
